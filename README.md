@@ -4,7 +4,7 @@ A full-stack, AG-UI-powered AI chat workspace built for the **Sorsiri Software D
 
 > **Core idea:** SIA reads a living, two-way **Brand Memory**, streams typed **AG-UI** events and tool calls over SSE, applies narrow **RFC 6902 `STATE_DELTA`** updates to a live artifact preview, and keeps the human as the source of truth—with inline approval, versioning, diffing, and PostgreSQL persistence.
 
-For the full engineering & UX memo (including live runtime status, product-research mapping, architecture diagram, and roadmap), visit **`/architecture`** inside the running app.
+For the full engineering & UX thinking document, read **[THINKING.md](./THINKING.md)** (and visit **`/architecture`** inside the running app for the live interactive memo with runtime status). For detailed setup instructions, see **[SETUP.md](./SETUP.md)**.
 
 ---
 

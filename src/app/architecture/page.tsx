@@ -62,7 +62,7 @@ export default async function ArchitecturePage() {
     },
     {
       area: "Model & Pydantic AI",
-      done: "Companion FastAPI + Pydantic AI 2.x AGUIAdapter (backend/app/main.py), native server-side Gemini/OpenAI/OpenRouter/Anthropic/Groq tool adapters, cited Gemini or OpenRouter web search for research requests, and an honestly labeled built-in engine.",
+      done: "Companion FastAPI + Pydantic AI 2.x AGUIAdapter (backend/app/main.py), native server-side Gemini/OpenAI/OpenRouter/Anthropic/Groq tool adapters with automatic OpenRouter fallback, cited Gemini or OpenRouter web search for research requests, and an honestly labeled built-in engine.",
       next: "Provider-specific rate limiting, token/cost telemetry, structured eval suite, and multi-turn custom-tool result loops.",
     },
     {
@@ -187,7 +187,8 @@ export default async function ArchitecturePage() {
           <p className="mt-2 text-[14.5px] leading-relaxed text-[#52525B]">
             The seam that matters is the typed AG-UI event stream. The React workspace renders identically whether
             events originate from the companion <strong>FastAPI + Pydantic AI</strong> server, a live server-side LLM
-            provider (Gemini, OpenAI, Anthropic, Groq), or the deterministic built-in AG-UI engine.
+            provider (Gemini, OpenAI, OpenRouter, Anthropic, Groq—with automatic OpenRouter fallback), or the
+            deterministic built-in AG-UI engine.
           </p>
 
           <div className="mt-5 grid gap-3 rounded-2xl border border-[#E6E4DE] bg-white p-6 md:grid-cols-[1fr_auto_1fr_auto_1fr] md:items-center">
